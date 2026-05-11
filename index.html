@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fatimah Zahro | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio pribadi Fatimah Zahro: profil, keahlian, proyek, dan kontak."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Ke bagian beranda">FZ</a>
+      <nav class="nav" aria-label="Navigasi utama">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Skill</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Ganti tema">
+        <span class="theme-icon" aria-hidden="true">☾</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Portfolio Pribadi</p>
+          <h1>Fatimah Zahro</h1>
+          <p class="hero-copy">
+            Saya membangun pengalaman digital yang rapi, responsif, dan mudah
+            digunakan. Portofolio ini siap kamu ubah sesuai data, karya, dan
+            gaya personalmu.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Lihat Proyek</a>
+            <a class="button secondary" href="#contact">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Ilustrasi area kerja digital">
+          <img src="assets/portfolio-visual.svg" alt="" />
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading">
+          <p class="eyebrow">Tentang Saya</p>
+          <h2>Profil Singkat</h2>
+        </div>
+        <div class="about-grid">
+          <p>
+            Halo, saya Fatimah. Saya tertarik pada pengembangan web, desain
+            antarmuka, dan cara teknologi membantu pekerjaan menjadi lebih
+            sederhana. Saya suka membuat produk yang tampil bersih dan terasa
+            nyaman dipakai.
+          </p>
+          <div class="stats" aria-label="Ringkasan pencapaian">
+            <div>
+              <strong>6+</strong>
+              <span>Proyek latihan</span>
+            </div>
+            <div>
+              <strong>3</strong>
+              <span>Bidang minat</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Siap belajar</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Keahlian</p>
+          <h2>Tools dan Fokus</h2>
+        </div>
+        <div class="skill-list">
+          <article class="skill-card">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript, responsive layout, aksesibilitas dasar.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Design</h3>
+            <p>Wireframe, UI clean, typography, pemilihan warna, prototyping.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Workflow</h3>
+            <p>GitHub, dokumentasi proyek, deployment dengan GitHub Pages.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Karya</p>
+          <h2>Proyek Pilihan</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="assets/project-dashboard.svg" alt="" />
+            <div>
+              <h3>Dashboard Kegiatan</h3>
+              <p>
+                Tampilan dashboard untuk mencatat kegiatan harian, status tugas,
+                dan prioritas mingguan.
+              </p>
+              <a href="#" aria-label="Buka proyek Dashboard Kegiatan">Detail</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-store.svg" alt="" />
+            <div>
+              <h3>Landing Page Produk</h3>
+              <p>
+                Halaman promosi produk dengan CTA jelas, tampilan mobile-first,
+                dan struktur konten yang mudah dipindai.
+              </p>
+              <a href="#" aria-label="Buka proyek Landing Page Produk">Detail</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="assets/project-notes.svg" alt="" />
+            <div>
+              <h3>Aplikasi Catatan</h3>
+              <p>
+                Konsep aplikasi catatan sederhana untuk menyimpan ide, daftar
+                belajar, dan agenda kecil.
+              </p>
+              <a href="#" aria-label="Buka proyek Aplikasi Catatan">Detail</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Kontak</p>
+          <h2>Mari Terhubung</h2>
+        </div>
+        <div class="contact-panel">
+          <p>
+            Tertarik berkolaborasi atau ingin melihat kode saya? Silakan hubungi
+            melalui email atau GitHub.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:emailkamu@example.com">emailkamu@example.com</a>
+            <a href="https://github.com/username" target="_blank" rel="noreferrer">
+              github.com/username
+            </a>
+            <a href="https://www.linkedin.com/in/username" target="_blank" rel="noreferrer">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Fatimah Zahro. Dibuat untuk GitHub Pages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
